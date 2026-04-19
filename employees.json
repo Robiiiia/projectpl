@@ -1,0 +1,26 @@
+[
+  {
+    "id": 3,
+    "name": "wldjo",
+    "email": "wdoij@gmail.com",
+    "position": "idd",
+    "salary": 120000.0,
+    "score": 100
+  },
+  {
+    "id": 4,
+    "name": "robiia",
+    "email": "robiia@gmail.com",
+    "position": "hr",
+    "salary": 130000.0,
+    "score": 95
+  },
+  {
+    "id": 5,
+    "name": "fatima",
+    "email": "fatima@gmail.com",
+    "position": "manager",
+    "salary": 120000.0,
+    "score": 90
+  }
+]
